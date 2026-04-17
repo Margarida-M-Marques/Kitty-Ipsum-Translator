@@ -363,3 +363,4 @@ echo M
 echo M
 echo M
 ./script.sh < name.txt
+./script.sh < name.txt 2> stderr.txt
