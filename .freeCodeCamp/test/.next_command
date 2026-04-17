@@ -545,3 +545,6 @@ wc -l kitty_ipsum_1.txt
 wc -w kitty_ipsum_1.txt
 wc -w kitty_ipsum_1.txt
 wc -m kitty_ipsum_1.txt
+__vsc_prompt_cmd_original
+cat kitty_ipsum_1.txt
+wc kitty_ipsum_1.txt
