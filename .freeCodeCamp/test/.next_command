@@ -362,3 +362,4 @@ chmod +x script.sh
 echo M
 echo M
 echo M
+./script.sh < name.txt
