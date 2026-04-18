@@ -721,3 +721,4 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 echo -e "\nLines that they appear on:" >> kitty_info.txt
 echo -e "\nLines that they appear on:" >> kitty_info.txt
 echo -e "\nLines that they appear on:" >> kitty_info.txt
+grep -n 'meow[a-z]*' kitty_ipsum_2.txt
