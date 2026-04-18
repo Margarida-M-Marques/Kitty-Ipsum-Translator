@@ -656,3 +656,4 @@ grep -n 'cat[a-z]*' kitty_ipsum_1.txt
 grep -n 'cat[a-z]*' kitty_ipsum_1.txt ! sed 's/([0-9]+).*/\1/'
 grep -n 'cat[a-z]*' kitty_ipsum_1.txt ! sed -E 's/([0-9]+).*/\1/'
 grep -n 'cat[a-z]*' kitty_ipsum_1.txt
+grep -n 'cat[a-z]*' kitty_ipsum_1.txt
