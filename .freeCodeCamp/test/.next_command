@@ -606,3 +606,6 @@ grep is a command for searching for patterns in text.
 grep 'meow' kitty_ipsum_1.txt
 man grep
 grep --color 'meow' kitty_ipsum_1.txt
+grep --n 'meow' kitty_ipsum_1.txt
+grep -n 'meow' kitty_ipsum_1.txt
+grep --color -n 'meow' kitty_ipsum_1.txt
