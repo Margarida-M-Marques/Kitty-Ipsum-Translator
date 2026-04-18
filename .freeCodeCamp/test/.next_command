@@ -602,3 +602,5 @@ cat kitty_ipsum_1.txt
 echo -e "\nNumber of characters:" >> kitty_info.txt
 cat kitty_ipsum_1.txt
 wc -m < kitty_ipsum_1.txt >> kitty_info.txt
+grep is a command for searching for patterns in text.
+grep 'meow' kitty_ipsum_1.txt
