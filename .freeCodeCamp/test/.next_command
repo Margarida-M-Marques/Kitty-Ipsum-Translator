@@ -667,3 +667,6 @@ cat kitty_ipsum_2.txt
 echo -e "\nNumber of words:" >> kitty_info.txt
 __vsc_prompt_cmd_original
 echo -e "\nNumber of words:" >> kitty_info.txt
+wc -m < kitty_ipsum_1.txt >> kitty_info.txt
+wc -m < kitty_ipsum_2.txt >> kitty_info.txt
+wc -w < kitty_ipsum_2.txt >> kitty_info.txt
