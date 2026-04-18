@@ -653,3 +653,6 @@ grep -o 'cat[a-z]*' kitty_ipsum_1.txt
 echo -e "\nLines that they appear on:" >> kitty_info.txt
 __vsc_prompt_cmd_original
 grep -n 'cat[a-z]*' kitty_ipsum_1.txt
+grep -n 'cat[a-z]*' kitty_ipsum_1.txt ! sed 's/([0-9]+).*/\1/'
+grep -n 'cat[a-z]*' kitty_ipsum_1.txt ! sed -E 's/([0-9]+).*/\1/'
+grep -n 'cat[a-z]*' kitty_ipsum_1.txt
